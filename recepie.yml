@@ -1,0 +1,21 @@
+---
+type: specs.openrewrite.org/v1beta/recipe
+name: org.openrewrite.codemods.migrate.nextjs.NextJsCodemods
+displayName: Next.js Codemods for API Updates
+description: |
+  Next.js provides Codemod transformations to help upgrade your [Next.js](https://nextjs.org/) codebase when an API is updated or deprecated.
+tags:
+  - nextjs
+  - codemods
+recipeList:
+  - org.openrewrite.codemods.migrate.nextjs.v6.UrlToWithrouter
+  - org.openrewrite.codemods.migrate.nextjs.v8.WithampToConfig
+  - org.openrewrite.codemods.migrate.nextjs.v9.NameDefaultComponent
+  - org.openrewrite.codemods.migrate.nextjs.v10.AddMissingReactImport
+  - org.openrewrite.codemods.migrate.nextjs.v11.CraToNext
+  - org.openrewrite.codemods.migrate.nextjs.v13_0.NextImageToLegacyImage
+  - org.openrewrite.codemods.migrate.nextjs.v13_0.NextImageExperimental
+  - org.openrewrite.codemods.migrate.nextjs.v13_0.NewLink
+  - org.openrewrite.codemods.migrate.nextjs.v13_2.BuiltInNextFont
+  - org.openrewrite.codemods.migrate.nextjs.v14_0.NextOgImport
+  - org.openrewrite.codemods.migrate.nextjs.v14_0.MetadataToViewportExport
